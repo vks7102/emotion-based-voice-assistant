@@ -1,0 +1,11 @@
+whisper
+pvporcupine
+pyaudio
+numpy
+librosa
+tensorflow
+speechrecognition
+requests
+tk
+openai
+elevenlabs
